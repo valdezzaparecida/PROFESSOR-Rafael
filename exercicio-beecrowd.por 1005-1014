@@ -1,0 +1,88 @@
+programa {
+  funcao inicio() {
+        real a,b, media
+    escreva("Valor A: ")
+    leia(a)
+    escreva("Valor B: ")
+    leia(b)
+    media=(a*3.5+b*7.5)/11
+    escreva("Valor da média é:"+ media)
+    
+
+   //1006
+    real a,b,c, media
+    escreva("Valor A: ")
+    leia(a)
+    escreva("Valor B: ")
+    leia(b)
+    escreva("Valor C: ")
+    leia(c)
+    media=(a*2+b*3+c*5)/10
+    escreva("Valor da média é:"+ media)
+
+    //1008
+
+    inteiro numero,valor,horas
+    real salario, valorHora
+    escreva("Número de funcionários:")
+    leia(numero)
+    escreva("horas trabalhadas: ")
+    leia(horas)
+    escreva("Valor por hora: ")
+    leia(valor)
+    salario=horas*valorHora
+    escreva("Salário R$ "+salario, ",00")
+
+    //1009
+
+    real nome, salario, vendas
+    inteiro vendasMesal
+    escreva("Nome do vendedor: ")
+    leia(nome)
+    escreva("Salário mensal do vendedor R$ ")
+    leia(salario)
+    escreva("valor de vendas mensais R$ ")
+    leia(vendas)
+    vendasMesal= (salario+vendas)*(15/100)
+    escreva("Salário mensal R$ "+ vendasMesal,",00")
+
+    //1010
+
+   inteiro codPeca1, codPeca2, qtdPeca1, qtdPeca2, valor_total_pecas
+   real valorUnit1, valorUnit2, total
+   escreva("Digite o código da peça 1: ")
+   leia(codPeca1)
+   escreva("Digite a quantidade da peça 1: ")
+   leia(qtdPeca1)
+   escreva("valor unitário da peça 1: ")
+   leia(valorUnit1)
+   escreva("Digite o código da peça 2: ")
+   leia(codPeca2)
+   escreva("Digite a quantidade da peça 2: ")
+   leia(qtdPeca2)
+   escreva(" valor unitário da peça 2: ")
+   leia(valorUnit2)
+   total= (qtdPeca1*valorUnit1)+(qtdPeca2*valorUnit2)
+   escreval("Total a pagar: R$ "+ total)
+
+   //1014
+
+  real distancia, gasolina
+  inteiro consumoMedio
+   escreva("Distância total percorrida: ")
+   leia(distancia)
+   escreva("Digite o total de combustível gasto: ")
+   leia(gasolina)
+   consumoMedio= distancia / gasolina
+   escreval("Consumo médio do automóvel: "+ consumoMedio, " km/l")
+
+
+  
+   
+   
+
+  
+  }
+}
+  }
+}
